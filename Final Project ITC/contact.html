@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>C.Y.B.E.R Navigation</title>
+    <link rel="stylesheet" href="contact.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">
+            <img href="index.html" src="image/drawing.svg" alt="C.Y.B.E.R Logo">
+            <div class="logo    -text"> 
+                <h1>C.Y.B.E.R</h1>
+                <p>Cybersecurity for Youth, Beginners, Education & Responsibility</p>
+            </div>
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html">home page</a></li>
+            <li><a href="lesson.html">lesson</a></li>
+        </ul>
+    </nav>
+<main class="page">
+    <header class="hero">
+      <h1>C.Y.B.E.R Learning Hub</h1>
+      <p class="tagline">Your safety matters — let’s build a safer digital world together.</p>
+    </header>
+
+    <section class="contact-grid">
+      <div class="contact-card info">
+        <h2>Contact Information</h2>
+
+        <ul class="contact-list">
+          <li><strong>Email:</strong>
+            <a href="mailto:cyberteam.support@gmail.com">cyberteam.support@gmail.com</a>
+          </li>
+          <li><strong>Phone:</strong>
+            <a href="tel:+639123456789">(+63) 912-345-6789</a>
+            <span class="muted"> (Available Mon–Fri, 9AM–4PM)</span>
+          </li>
+          <li><strong>Address:</strong>
+            C.Y.B.E.R Learning Hub<br />
+            Digital Safety Center, Philippines
+          </li>
+        </ul>
+
+        <h3>Follow Us</h3>
+        <ul class="social">
+          <li><a href="#" aria-label="C.Y.B.E.R Official on Facebook">Facebook: C.Y.B.E.R Official</a></li>
+          <li><a href="#" aria-label="Instagram @cyber.safe">Instagram: @cyber.safe</a></li>
+          <li><a href="#" aria-label="TikTok @cyber_youth_edu">TikTok: @cyber_youth_edu</a></li>
+        </ul>
+
+        <footer class="closing">
+          <p>Thank you for reaching out to C.Y.B.E.R. Your safety matters to us.</p>
+        </footer>
+      </div>
+
+      <div class="contact-card form">
+        <h2>Send Us a Message</h2>
+
+        <!-- Replace action with your real endpoint (server script or 3rd-party form handler) -->
+        <form action="#" method="post" autocomplete="on" novalidate>
+          <label for="name">Your Name</label>
+          <input id="name" name="name" type="text" placeholder="Enter your name" required />
+
+          <label for="email">Your Email</label>
+          <input id="email" name="email" type="email" placeholder="you@example.com" required />
+
+          <label for="message">Your Message</label>
+          <textarea id="message" name="message" rows="6" placeholder="Write your message here..." required></textarea>
+
+          <div class="form-meta">
+            <small class="hint">We usually respond within 24–48 hours.</small>
+          </div>
+
+          <button type="submit" class="btn">Send Message</button>
+        </form>
+
+        <div class="faq">
+          <h3>FAQ — Frequently Asked Questions</h3>
+          <dl>
+            <dt>How long does it take to get a reply?</dt>
+            <dd>We usually respond within 24–48 hours.</dd>
+
+            <dt>Can students ask for help with lessons?</dt>
+            <dd>Yes! We are happy to assist with any C.Y.B.E.R lesson.</dd>
+
+            <dt>Is my message private?</dt>
+            <dd>Yes. We do not share your message or personal information with anyone.</dd>
+          </dl>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; <span id="year"></span> C.Y.B.E.R Learning Hub — Digital Safety Center, Philippines</p>
+  </footer>
+
+  <script>
+    // small script to keep year current and enhance accessibility
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>

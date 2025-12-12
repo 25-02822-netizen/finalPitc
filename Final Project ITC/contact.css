@@ -1,0 +1,289 @@
+body {
+    background: url("image/background.png");
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: cover;
+}
+/* Reset some default styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Navbar styling */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgb(255,255,255, 0.1);
+    padding: 10px 30px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.34342);
+    margin: 20px;
+    backdrop-filter: blur(2.5px);
+}
+
+/* Logo section */
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo img {
+    width: 50px;
+    height: 50px;
+}
+
+.logo-text h1 {
+    font-size: 20px;
+    color: #11676a;
+}
+
+.logo-text p {
+    font-size: 10px;
+    color: #555;
+}
+
+/* ===================================
+   GLOBAL RESET
+=================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* ===================================
+   PAGE BACKGROUND
+=================================== */
+body {
+    background: linear-gradient(135deg, #1d7a8c, #274060, #1c3144);
+    background-attachment: fixed;
+    background-size: cover;
+    color: #ffffff;
+    padding-bottom: 40px;
+}
+
+/* ===================================
+   NAVIGATION BAR
+=================================== */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgba(255,255,255,0.1);
+    padding: 12px 30px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    margin: 20px;
+    backdrop-filter: blur(4px);
+}
+
+/* Logo area */
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo img {
+    width: 50px;
+    height: 50px;
+}
+
+.logo-text h1 {
+    font-size: 20px;
+    color: #cdefff;
+}
+
+.logo-text p {
+    font-size: 10px;
+    color: #d8f8ff;
+}
+
+/* Navigation links */
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links li a {
+    text-decoration: none;
+    color: #e3f6ff;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.nav-links li a:hover {
+    color: #ffffff;
+}
+
+/* ===================================
+   PAGE CONTAINER
+=================================== */
+.page {
+    padding: 30px;
+    max-width: 1300px;
+    margin: auto;
+}
+
+/* ===================================
+   HERO / HEADER
+=================================== */
+.hero {
+    text-align: center;
+    background: rgba(255,255,255,0.15);
+    padding: 25px;
+    border-radius: 12px;
+    backdrop-filter: blur(8px);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+    margin-bottom: 30px;
+}
+
+.hero h1 {
+    font-size: 40px;
+    letter-spacing: 1px;
+    color: #ffffff;
+}
+
+.tagline {
+    font-size: 18px;
+    margin-top: 5px;
+    color: #e3faff;
+}
+
+/* ===================================
+   CONTACT GRID
+=================================== */
+.contact-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 30px;
+}
+
+/* ===================================
+   CONTACT CARDS (Glass effect)
+=================================== */
+.contact-card {
+    background: rgba(255,255,255,0.12);
+    padding: 25px;
+    border-radius: 12px;
+    backdrop-filter: blur(6px);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+}
+
+.contact-card h2 {
+    font-size: 26px;
+    margin-bottom: 15px;
+}
+
+/* Contact list */
+.contact-list,
+.social {
+    list-style: none;
+    margin-top: 10px;
+}
+
+.contact-list li,
+.social li {
+    margin-bottom: 10px;
+}
+
+.contact-list a {
+    color: #c0eaff;
+    text-decoration: underline;
+}
+
+.contact-list a:hover {
+    color: #ffffff;
+}
+
+/* Social links */
+.social a {
+    color: #d8f8ff;
+    font-weight: bold;
+}
+
+.social a:hover {
+    color: #ffffff;
+}
+
+/* ===================================
+   FORM STYLING
+=================================== */
+form label {
+    display: block;
+    margin-top: 12px;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #eaffff;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 10px;
+    font-size: 15px;
+    border-radius: 6px;
+    border: none;
+    outline: none;
+    background: #f2fbff;
+}
+
+textarea {
+    resize: vertical;
+}
+
+/* Submit button */
+.btn {
+    margin-top: 15px;
+    width: 100%;
+    padding: 12px;
+    border: none;
+    background: #0b95a5;
+    color: white;
+    font-size: 18px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #087786;
+}
+
+/* FAQ section */
+.faq {
+    margin-top: 30px;
+}
+
+.faq h3 {
+    margin-bottom: 10px;
+    font-size: 22px;
+}
+
+.faq dt {
+    font-weight: bold;
+    margin-top: 12px;
+}
+
+.faq dd {
+    margin-left: 12px;
+    opacity: 0.9;
+}
+
+/* ===================================
+   FOOTER
+=================================== */
+.site-footer {
+    text-align: center;
+    margin-top: 40px;
+    color: #d7f3ff;
+    font-size: 14px;
+    padding-bottom: 20px;
+}
